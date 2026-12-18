@@ -59,11 +59,16 @@ decisions.
 
 ## 🚀 Featured Projects
 
-### [EyeQ — Intelligent Road Condition Monitoring](https://github.com/VibhuttiiSharma/eyeq)
+### 🛣️ EyeQ — Smart Road Intelligence
 
-An IoT-based team project that uses sensor readings to detect
-potential potholes and visualise road conditions on an
-interactive map.
+An IoT-based road monitoring system that uses sensor data,
+geospatial visualisation and repeat-pass analysis to identify
+potential road defects and prioritise maintenance.
+
+`Data Analytics` `IoT` `JavaScript` `Geospatial Visualisation`
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-8B5CF6?style=for-the-badge)](https://vibhuttiisharma.github.io/eyeq/dashboard.html)
+[![Source Code](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github)](https://github.com/VibhuttiiSharma/eyeq)
 
 `IoT` `ESP32` `JavaScript` `Leaflet` `Sensor Data`
 
