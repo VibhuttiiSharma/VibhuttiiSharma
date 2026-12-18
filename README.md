@@ -1,40 +1,105 @@
-![Vibhuti Sharma • Data Analytics and Digital Marketing](./header.svg)
+![Vibhuti Sharma](./header.svg)
 
-I'm **Vibhuti Sharma**, a third-year B.Tech Computer Science student specialising in AI and Machine Learning at Amity University Madhya Pradesh, Gwalior.
+## 👋 Hey, I'm Vibhuti!
 
-I'm interested in what happens after someone clicks an ad. Which campaigns bring in customers? Where do people leave before buying? I'm learning to use data to answer those questions.
+I'm a third-year Computer Science student specialising in
+Artificial Intelligence & Machine Learning at Amity University,
+Madhya Pradesh.
 
-**Open to internships in data analytics and digital marketing** · [Connect on LinkedIn](https://www.linkedin.com/in/vibhuti-sharma-14a361324/)
+I'm particularly interested in understanding consumer behaviour,
+analysing data and exploring how businesses make data-driven
+decisions.
 
-## What I'm learning
+- 📊 Exploring Data Analytics & Business Intelligence
+- 📈 Learning Digital Marketing & Marketing Analytics
+- 🏆 Research Hackathon Winner
+- 🎓 B.Tech CSE (AI & ML)
+- 💼 Open to internship opportunities
 
-| Focus | What I want to do |
-| --- | --- |
-| Data analysis | Clean sales data in Excel and compare customer groups with SQL and Python |
-| Visualisation | Build Power BI dashboards that explain changes in revenue and conversion rates |
-| Digital marketing | Explore SEO and use Google Analytics to compare traffic sources |
+---
 
-**Next project** · Compare two campaigns by cost per purchase and return on ad spend. Would I recommend the same campaign if I only looked at clicks?
+## 🛠️ Technical Skills
 
-## Featured project
+### Programming & Databases
 
-### [EyeQ ↗](https://github.com/VibhuttiiSharma/eyeq) · Pothole detection and road mapping
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-How can we tell a pothole from a one-off bump? Our team built a prototype that looks for jolts at the same spot across repeated passes. In the desk demo, a physical sensor records the jolts while a simulated vehicle follows a route on a map.
+### Analytics & Visualisation — Currently Learning
 
-**Hardware**  `ESP32` `MPU6050`  ·  **Mapping**  `JavaScript` `Leaflet` `OSRM`
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logoColor=black)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 
-## Team projects & research
+### Digital Marketing — Exploring
 
-- **Driver Drowsiness Detection** — A hackathon project exploring computer vision for recognising signs of driver fatigue.
-- **FloodGuard AI** — A team hackathon project focused on flooding.
-- **Research hackathon** — My two teammates and I won for a paper we wrote together.
+![SEO](https://img.shields.io/badge/SEO-8B5CF6?style=for-the-badge)
+![Google Analytics](https://img.shields.io/badge/Google_Analytics-E37400?style=for-the-badge&logo=googleanalytics&logoColor=white)
+![Marketing Analytics](https://img.shields.io/badge/Marketing_Analytics-C084FC?style=for-the-badge)
 
-## Technical toolkit
+### Development Tools
 
-| Area | Hands-on experience |
-| --- | --- |
-| Programming | Python · JavaScript · C++ · Java · Kotlin |
-| Web development | HTML · CSS · JavaScript |
-| Databases | SQL · JDBC |
-| Development tools | Git · GitHub · VS Code · Android Studio · Eclipse |
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge)
+
+---
+
+## 🏆 Achievements & Experience
+
+- 🥇 Research hackathon winner with a three-member team.
+- 💻 Participated in multiple technical hackathons.
+- 🌐 Completed a web development internship at Thiranex EduTech.
+- 🤝 Collaborated on interdisciplinary technology projects.
+
+---
+
+## 🚀 Featured Projects
+
+### [EyeQ — Intelligent Road Condition Monitoring](https://github.com/VibhuttiiSharma/eyeq)
+
+An IoT-based team project that uses sensor readings to detect
+potential potholes and visualise road conditions on an
+interactive map.
+
+`IoT` `ESP32` `JavaScript` `Leaflet` `Sensor Data`
+
+### Driver Drowsiness Detection
+
+A computer vision-based team project exploring driver fatigue
+detection and road safety.
+
+`Computer Vision` `Python` `AI`
+
+### FloodGuard AI
+
+A collaborative hackathon project focused on flood-related
+challenges and disaster management.
+
+`AI` `Disaster Management` `Hackathon`
+
+---
+
+## 📚 Currently Exploring
+
+- Data cleaning and exploratory data analysis
+- SQL queries and database management
+- Interactive Power BI dashboards
+- Customer segmentation and consumer behaviour
+- Digital marketing campaign performance
+- Business performance metrics and KPIs
+
+---
+
+## 🌐 Let's Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vibhuti-sharma-14a361324/)
+
+---
+
+<p align="center">
+  <i>Exploring the intersection of data, creativity and business.</i>
+</p>
